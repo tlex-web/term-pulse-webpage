@@ -39,8 +39,7 @@ Declared values (must be multiples of 4):
 | lg | 24px | Component group gaps, card padding default |
 | xl | 32px | Layout gaps between components |
 | 2xl | 48px | Section vertical padding (mobile) |
-| 3xl | 64px | Section vertical padding (desktop), page-level spacing |
-| 4xl | 96px | Hero section vertical padding (desktop) |
+| 3xl | 64px | Section vertical padding (desktop), hero vertical padding, page-level spacing |
 
 Exceptions:
 - Touch targets: 48x48px minimum on all interactive elements at mobile breakpoints (per VIS-04, D-31)
@@ -57,13 +56,14 @@ Section headings: centered. Body/description text: left-aligned (per D-14).
 
 | Role | Size (mobile / desktop) | Weight | Line Height | Letter Spacing |
 |------|-------------------------|--------|-------------|----------------|
-| Body | 16px / 16px | 400 (regular) | 1.6 | normal |
-| Label | 14px / 14px | 500 (medium) | 1.4 | 0.01em |
+| Body / Description | 16px / 16px | 400 (regular) | 1.6 | normal |
+| Label | 14px / 14px | 700 (bold) | 1.4 | 0.01em |
 | Section heading | 28px / 36px | 700 (bold) | 1.2 | -0.02em |
-| Hero headline | 40px / 56px | 800 (extrabold) | 1.1 | -0.02em |
-| Section description | 16px / 18px | 400 (regular) | 1.6 | normal |
+| Hero headline | 40px / 56px | 700 (bold) | 1.1 | -0.02em |
 
-**Weight budget:** 3 weights loaded: 400, 500 (labels/buttons only), 700. Hero uses 800 extrabold as a fourth weight for maximum impact. All from Inter variable font (single file, no additional network cost).
+**Weight budget:** 2 weights loaded: 400 (regular) and 700 (bold). Labels and buttons use 700 for emphasis. Hero headline uses 700 at 56px desktop -- visual dominance comes from size alone. All from Inter variable font (single file, no additional network cost).
+
+**Desktop font sizes:** 14px (label), 16px (body/description), 36px (section heading), 56px (hero headline) -- 4 sizes. Section descriptions use 16px matching body, distinguished by muted color (#7A6355) rather than a separate size.
 
 ---
 
@@ -165,6 +165,14 @@ Container: max-width 1200px, centered with auto margins. Horizontal padding scal
 
 ---
 
+## Visual Hierarchy & Focal Points
+
+**Primary focal point:** Hero headline at 56px / 700 weight, supported by primary CTA button as secondary anchor. The headline's size dominance (56px vs next-largest 36px) creates the entry point; the accent-dark CTA (#A34E28) provides the action anchor below it.
+
+**Section rhythm:** Each section follows heading (36px/700) then body (16px/400 muted) then content pattern, ensuring consistent scanability down the page.
+
+---
+
 ## Component Primitives Contract
 
 ### Button
@@ -174,7 +182,7 @@ Per D-20 through D-24, D-34.
 | Prop | Type | Values |
 |------|------|--------|
 | variant | string | `"primary"` (filled accent dark), `"secondary"` (outlined accent), `"ghost"` (text only), `"icon"` (icon-only) |
-| size | string | `"sm"` (h-36px, text-14px, px-16px), `"md"` (h-44px, text-16px, px-24px), `"lg"` (h-52px, text-18px, px-32px) |
+| size | string | `"sm"` (h-36px, text-14px, px-16px), `"md"` (h-44px, text-16px, px-24px), `"lg"` (h-52px, text-16px, px-32px) |
 | leftIcon | ReactNode | Optional icon before label |
 | rightIcon | ReactNode | Optional icon after label |
 | href | string | If provided, renders as `<Link>` (internal) or `<a>` (external). Otherwise `<button>`. |
@@ -184,7 +192,7 @@ Visual spec:
 - Primary: background #A34E28, text white, hover background #8B4222, rounded-lg (16px), shadow-sm on hover
 - Secondary: border 2px #C4653A, text #C4653A, hover background #FDF6F0, rounded-lg
 - Ghost: text #C4653A, hover text #A34E28, no background, no border
-- Icon: 48x48px touch target, ghost styling, centered icon
+- Icon: 48x48px touch target, ghost styling, centered icon. **Accessibility: icon-only buttons require an `aria-label` prop at the usage site describing the action (e.g., `aria-label="Open menu"`).**
 - All sizes meet 48px minimum height on mobile (sm size uses min-h-48px on touch devices)
 - Focus: 2px ring #C4653A at 50% opacity, 2px offset
 
@@ -232,7 +240,7 @@ Per D-26.
 | className | string | Optional Tailwind overrides |
 | children | ReactNode | Text content |
 
-Visual spec: background #F5DDD0, text #8B4422, font-weight 500, text-14px, padding 4px 12px, rounded-full (pill).
+Visual spec: background #F5DDD0, text #8B4422, font-weight 700, text-14px, padding 4px 12px, rounded-full (pill).
 
 ---
 
@@ -243,7 +251,7 @@ Per D-38, D-44, D-45, D-46. Tone: warm, encouraging, student-friendly. Second pe
 | Element | Copy |
 |---------|------|
 | Primary CTA | "Sign up for early access" |
-| Secondary CTA | "Try the web app" (links to term-pulse.web.app) |
+| Secondary CTA | "Try TermPulse on the web" (links to term-pulse.web.app) |
 | Hero headline | "You're not bad at planning -- you just don't have feedback yet" |
 | Hero subheadline | "TermPulse tracks how long things actually take, then coaches you to estimate better -- week by week." |
 | Section: Features heading | "Built around one insight" |
