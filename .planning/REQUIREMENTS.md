@@ -18,10 +18,10 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Content Sections
 
-- [ ] **FEAT-01**: Visitor sees 3-4 feature highlight cards covering the estimation feedback loop, weekly planner, and time tracking
-- [ ] **FEAT-02**: Each feature card has an icon or visual and a concise description using student-friendly language
-- [ ] **HOW-01**: Visitor sees a step-by-step "How it works" section explaining the estimation feedback loop (estimate -> track -> learn -> improve)
-- [ ] **HOW-02**: Each step has a visual element (icon, illustration, or mini screenshot) making the flow scannable
+- [x] **FEAT-01**: Visitor sees 3-4 feature highlight cards covering the estimation feedback loop, weekly planner, and time tracking
+- [x] **FEAT-02**: Each feature card has an icon or visual and a concise description using student-friendly language
+- [x] **HOW-01**: Visitor sees a step-by-step "How it works" section explaining the estimation feedback loop (estimate -> track -> learn -> improve)
+- [x] **HOW-02**: Each step has a visual element (icon, illustration, or mini screenshot) making the flow scannable
 - [ ] **SHOT-01**: Visitor sees real app screenshots displayed on device mockups (3-5 key screens)
 - [ ] **SHOT-02**: Screenshots showcase planner, time tracking, and estimation insights screens
 - [ ] **FAQ-01**: Visitor can expand/collapse 4-6 FAQ items answering common questions (Is it free? What platforms? When can I try it? Is my data private?)
@@ -42,7 +42,7 @@ Requirements for initial release. Each maps to roadmap phases.
 - [x] **VIS-02**: Typography and spacing create a warm, personal, student-friendly feel (not corporate)
 - [x] **VIS-03**: Page is fully responsive with mobile-first design, working on screens from 320px to 1920px+
 - [x] **VIS-04**: All interactive elements have minimum 48x48px touch targets on mobile
-- [ ] **PROOF-01**: Page includes social proof elements — app maturity stats (v1.8, 28K LOC, 11 milestones) and/or credibility messaging ("Built by a student, for students")
+- [x] **PROOF-01**: Page includes social proof elements — app maturity stats (v1.8, 28K LOC, 11 milestones) and/or credibility messaging ("Built by a student, for students")
 
 ### Animation & Polish
 
@@ -109,12 +109,12 @@ Which phases cover which requirements. Updated during roadmap creation.
 | HERO-01 | Phase 2 | Complete |
 | HERO-02 | Phase 2 | Complete |
 | HERO-03 | Phase 2 | Complete |
-| FEAT-01 | Phase 2 | Pending |
-| FEAT-02 | Phase 2 | Pending |
-| HOW-01 | Phase 2 | Pending |
-| HOW-02 | Phase 2 | Pending |
+| FEAT-01 | Phase 2 | Complete |
+| FEAT-02 | Phase 2 | Complete |
+| HOW-01 | Phase 2 | Complete |
+| HOW-02 | Phase 2 | Complete |
 | FOOT-01 | Phase 2 | Pending |
-| PROOF-01 | Phase 2 | Pending |
+| PROOF-01 | Phase 2 | Complete |
 | CTA-01 | Phase 2 | Complete |
 | NAV-01 | Phase 3 | Pending |
 | NAV-02 | Phase 3 | Pending |

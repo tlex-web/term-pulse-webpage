@@ -49,7 +49,7 @@ Plans:
 **Plans:** 1/3 plans executed
 Plans:
 - [x] 02-01-PLAN.md — Icon map utility, phone mockup components, and HeroSection with split layout
-- [ ] 02-02-PLAN.md — SocialProofBar, FeaturesSection with icon circles, and HowItWorksSection with step connectors
+- [x] 02-02-PLAN.md — SocialProofBar, FeaturesSection with icon circles, and HowItWorksSection with step connectors
 - [ ] 02-03-PLAN.md — FooterSection with CTA, page.tsx rewrite replacing prototype with production sections
 **UI hint**: yes
 
