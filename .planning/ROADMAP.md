@@ -32,7 +32,7 @@ Decimal phases appear between their surrounding integers in numeric order.
   5. A `lib/constants.ts` file contains all page copy, feature data, and navigation items (no hardcoded text in components)
 **Plans:** 2 plans
 Plans:
-- [ ] 01-01-PLAN.md — Scaffold Next.js 15, configure Tailwind v4 terracotta theme, Inter font, utilities, and TypeScript types
+- [x] 01-01-PLAN.md — Scaffold Next.js 15, configure Tailwind v4 terracotta theme, Inter font, utilities, and TypeScript types
 - [ ] 01-02-PLAN.md — Content constants with all page copy, 5 component primitives (Container, Button, Section, Card, Badge), showcase page
 **UI hint**: yes
 

@@ -38,8 +38,8 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Visual Design & Branding
 
-- [ ] **VIS-01**: Page uses the warm terracotta color palette from TermPulse's Material 3 theme
-- [ ] **VIS-02**: Typography and spacing create a warm, personal, student-friendly feel (not corporate)
+- [x] **VIS-01**: Page uses the warm terracotta color palette from TermPulse's Material 3 theme
+- [x] **VIS-02**: Typography and spacing create a warm, personal, student-friendly feel (not corporate)
 - [ ] **VIS-03**: Page is fully responsive with mobile-first design, working on screens from 320px to 1920px+
 - [ ] **VIS-04**: All interactive elements have minimum 48x48px touch targets on mobile
 - [ ] **PROOF-01**: Page includes social proof elements — app maturity stats (v1.8, 28K LOC, 11 milestones) and/or credibility messaging ("Built by a student, for students")
@@ -58,7 +58,7 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Technical & Deployment
 
-- [ ] **TECH-01**: Page is built with Next.js (App Router) and React
+- [x] **TECH-01**: Page is built with Next.js (App Router) and React
 - [ ] **TECH-02**: Page uses static generation (SSG) for fast load times
 - [ ] **TECH-03**: Page loads in under 3 seconds on mobile (Lighthouse performance score 90+)
 - [ ] **TECH-04**: Page is deployed on Vercel with automatic deploys from the repository
@@ -101,9 +101,9 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| TECH-01 | Phase 1 | Pending |
-| VIS-01 | Phase 1 | Pending |
-| VIS-02 | Phase 1 | Pending |
+| TECH-01 | Phase 1 | Complete |
+| VIS-01 | Phase 1 | Complete |
+| VIS-02 | Phase 1 | Complete |
 | VIS-03 | Phase 1 | Pending |
 | VIS-04 | Phase 1 | Pending |
 | HERO-01 | Phase 2 | Pending |
