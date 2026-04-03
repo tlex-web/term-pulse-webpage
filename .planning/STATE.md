@@ -2,15 +2,15 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: verifying
-stopped_at: Phase 2 context gathered
-last_updated: "2026-04-03T11:58:31.488Z"
+status: executing
+stopped_at: Completed 02-01-PLAN.md
+last_updated: "2026-04-03T12:57:44.599Z"
 last_activity: 2026-04-03
 progress:
   total_phases: 5
   completed_phases: 1
-  total_plans: 2
-  completed_plans: 2
+  total_plans: 5
+  completed_plans: 3
   percent: 0
 ---
 
@@ -21,13 +21,13 @@ progress:
 See: .planning/PROJECT.md (updated 2026-04-03)
 
 **Core value:** Convince visiting students that TermPulse solves bad time estimation and get them interested enough to sign up as testers.
-**Current focus:** Phase 01 — foundation-design-system
+**Current focus:** Phase 02 — static-content-sections
 
 ## Current Position
 
-Phase: 2
-Plan: Not started
-Status: Phase complete — ready for verification
+Phase: 02 (static-content-sections) — EXECUTING
+Plan: 2 of 3
+Status: Ready to execute
 Last activity: 2026-04-03
 
 Progress: [░░░░░░░░░░] 0%
@@ -54,6 +54,7 @@ Progress: [░░░░░░░░░░] 0%
 *Updated after each plan completion*
 | Phase 01 P01 | 5min | 2 tasks | 16 files |
 | Phase 01 P02 | 3min | 2 tasks | 7 files |
+| Phase 02 P01 | 2min | 2 tasks | 4 files |
 
 ## Accumulated Context
 
@@ -68,6 +69,8 @@ Recent decisions affecting current work:
 - [Phase 01]: Preserved default Tailwind colors alongside custom terracotta tokens (no --color-*: initial)
 - [Phase 01]: All page copy centralized in lib/constants.ts -- no hardcoded text in components
 - [Phase 01]: Button renders as button/a/Link based on href prop with external link detection
+- [Phase 02]: Icon map uses explicit imports (not dynamic) for tree-shaking per D-06
+- [Phase 02]: All hero/mockup components are server components -- no use client needed
 
 ### Pending Todos
 
@@ -81,6 +84,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-04-03T11:58:31.483Z
-Stopped at: Phase 2 context gathered
-Resume file: .planning/phases/02-static-content-sections/02-CONTEXT.md
+Last session: 2026-04-03T12:57:44.586Z
+Stopped at: Completed 02-01-PLAN.md
+Resume file: None

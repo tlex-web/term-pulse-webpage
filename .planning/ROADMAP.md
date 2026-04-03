@@ -46,9 +46,9 @@ Plans:
   3. Visitor can scan 3-4 feature cards covering estimation feedback, weekly planner, and time tracking with icons and student-friendly descriptions
   4. Visitor can follow a step-by-step "How it works" section explaining the estimate-track-learn-improve loop with visual elements
   5. Footer displays contact info, privacy note, link to term-pulse.web.app, and social proof messaging (app maturity stats or "Built by a student, for students")
-**Plans:** 3 plans
+**Plans:** 1/3 plans executed
 Plans:
-- [ ] 02-01-PLAN.md — Icon map utility, phone mockup components, and HeroSection with split layout
+- [x] 02-01-PLAN.md — Icon map utility, phone mockup components, and HeroSection with split layout
 - [ ] 02-02-PLAN.md — SocialProofBar, FeaturesSection with icon circles, and HowItWorksSection with step connectors
 - [ ] 02-03-PLAN.md — FooterSection with CTA, page.tsx rewrite replacing prototype with production sections
 **UI hint**: yes
@@ -99,7 +99,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation & Design System | 0/2 | Planned | - |
-| 2. Static Content Sections | 0/3 | Planned | - |
+| 2. Static Content Sections | 1/3 | In Progress|  |
 | 3. Navigation & Interactive Sections | 0/TBD | Not started | - |
 | 4. Signup Form & Integration | 0/TBD | Not started | - |
 | 5. Polish, Accessibility & Launch | 0/TBD | Not started | - |

@@ -9,9 +9,9 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Hero & Navigation
 
-- [ ] **HERO-01**: Visitor sees a compelling headline and subheadline communicating the self-improvement angle within 5 seconds of landing
-- [ ] **HERO-02**: Visitor sees a primary CTA button ("Sign up for early access" or similar) prominently in the hero section
-- [ ] **HERO-03**: Visitor sees a real app screenshot or device mockup in the hero section
+- [x] **HERO-01**: Visitor sees a compelling headline and subheadline communicating the self-improvement angle within 5 seconds of landing
+- [x] **HERO-02**: Visitor sees a primary CTA button ("Sign up for early access" or similar) prominently in the hero section
+- [x] **HERO-03**: Visitor sees a real app screenshot or device mockup in the hero section
 - [ ] **NAV-01**: Visitor can navigate to any section via sticky navigation header with logo, anchor links, and CTA button
 - [ ] **NAV-02**: Navigation collapses to a mobile-friendly hamburger menu on small screens
 - [ ] **FOOT-01**: Footer displays contact info, privacy note, and link to the live web app (term-pulse.web.app)
@@ -34,7 +34,7 @@ Requirements for initial release. Each maps to roadmap phases.
 - [ ] **FORM-03**: Form submissions are delivered to the developer via a lightweight backend service (Web3Forms or similar)
 - [ ] **FORM-04**: Visitor sees a clear success confirmation after submitting the form
 - [ ] **FORM-05**: Form includes basic spam protection (honeypot field or similar)
-- [ ] **CTA-01**: Visitor sees a secondary "Try it now" CTA linking to term-pulse.web.app, positioned alongside or near the primary signup CTA
+- [x] **CTA-01**: Visitor sees a secondary "Try it now" CTA linking to term-pulse.web.app, positioned alongside or near the primary signup CTA
 
 ### Visual Design & Branding
 
@@ -106,16 +106,16 @@ Which phases cover which requirements. Updated during roadmap creation.
 | VIS-02 | Phase 1 | Complete |
 | VIS-03 | Phase 1 | Complete |
 | VIS-04 | Phase 1 | Complete |
-| HERO-01 | Phase 2 | Pending |
-| HERO-02 | Phase 2 | Pending |
-| HERO-03 | Phase 2 | Pending |
+| HERO-01 | Phase 2 | Complete |
+| HERO-02 | Phase 2 | Complete |
+| HERO-03 | Phase 2 | Complete |
 | FEAT-01 | Phase 2 | Pending |
 | FEAT-02 | Phase 2 | Pending |
 | HOW-01 | Phase 2 | Pending |
 | HOW-02 | Phase 2 | Pending |
 | FOOT-01 | Phase 2 | Pending |
 | PROOF-01 | Phase 2 | Pending |
-| CTA-01 | Phase 2 | Pending |
+| CTA-01 | Phase 2 | Complete |
 | NAV-01 | Phase 3 | Pending |
 | NAV-02 | Phase 3 | Pending |
 | SHOT-01 | Phase 3 | Pending |
