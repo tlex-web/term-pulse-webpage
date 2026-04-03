@@ -32,8 +32,8 @@ export function FooterSection() {
           </div>
         </div>
 
-        <div className="mt-6 text-center">
-          <p className="text-sm text-brown-muted">{FOOTER.copyright}</p>
+        <div className="mt-4 border-t border-border pt-4 text-center">
+          <p className="text-xs text-brown-muted">{FOOTER.copyright}</p>
         </div>
       </Container>
     </footer>
