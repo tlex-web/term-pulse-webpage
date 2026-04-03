@@ -12,7 +12,8 @@ Convince visiting students that TermPulse solves a real problem they have — ba
 
 ### Validated
 
-(None yet — ship to validate)
+- [x] Warm, personal visual design using TermPulse's terracotta palette — Validated in Phase 1: Foundation & Design System
+- [x] Responsive design (mobile + desktop) — Validated in Phase 1: Foundation & Design System
 
 ### Active
 
@@ -21,9 +22,7 @@ Convince visiting students that TermPulse solves a real problem they have — ba
 - [ ] "How it works" section explaining the estimation feedback loop step-by-step
 - [ ] App screenshots section with real screenshots from the app
 - [ ] Interest/tester signup form collecting email, platform preference, and what interests them
-- [ ] Warm, personal visual design using TermPulse's terracotta palette
 - [ ] Self-improvement messaging angle ("Get better at planning, week by week")
-- [ ] Responsive design (mobile + desktop)
 - [ ] Deployed on Vercel
 
 ### Out of Scope
@@ -113,4 +112,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-04-03 after initialization*
+*Last updated: 2026-04-03 after Phase 1 completion*
