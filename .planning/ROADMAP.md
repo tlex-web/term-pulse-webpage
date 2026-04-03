@@ -30,7 +30,10 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. A shared Container component and Button component render consistently across mobile (320px) and desktop (1920px)
   4. All interactive elements meet 48x48px minimum touch targets on mobile
   5. A `lib/constants.ts` file contains all page copy, feature data, and navigation items (no hardcoded text in components)
-**Plans**: TBD
+**Plans:** 2 plans
+Plans:
+- [ ] 01-01-PLAN.md — Scaffold Next.js 15, configure Tailwind v4 terracotta theme, Inter font, utilities, and TypeScript types
+- [ ] 01-02-PLAN.md — Content constants with all page copy, 5 component primitives (Container, Button, Section, Card, Badge), showcase page
 **UI hint**: yes
 
 ### Phase 2: Static Content Sections
@@ -91,7 +94,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation & Design System | 0/TBD | Not started | - |
+| 1. Foundation & Design System | 0/2 | Planned | - |
 | 2. Static Content Sections | 0/TBD | Not started | - |
 | 3. Navigation & Interactive Sections | 0/TBD | Not started | - |
 | 4. Signup Form & Integration | 0/TBD | Not started | - |
