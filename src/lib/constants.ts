@@ -128,6 +128,7 @@ export const FORM_CONFIG = {
 export const FOOTER = {
   appUrl: 'https://term-pulse.web.app',
   appUrlLabel: 'term-pulse.web.app',
+  contactEmail: 'hello@termpulse.app',
   privacyNote: 'Your data stays on your device. We never sell or share your information.',
   copyright: '\u00A9 2026 TermPulse',
   tagline: 'Built by a student, for students.',

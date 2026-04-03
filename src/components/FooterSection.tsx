@@ -12,7 +12,7 @@ export function FooterSection() {
           </div>
 
           <div className="flex flex-col items-center gap-3 md:items-end">
-            <div className="flex items-center gap-4">
+            <div className="flex flex-wrap items-center gap-4">
               <a
                 href={FOOTER.appUrl}
                 target="_blank"
@@ -20,6 +20,13 @@ export function FooterSection() {
                 className="text-sm text-terracotta hover:underline"
               >
                 {FOOTER.appUrlLabel}
+              </a>
+              <span className="text-brown-muted/30">|</span>
+              <a
+                href={`mailto:${FOOTER.contactEmail}`}
+                className="text-sm text-terracotta hover:underline"
+              >
+                {FOOTER.contactEmail}
               </a>
               <span className="text-brown-muted/30">|</span>
               <span className="text-xs text-brown-muted max-w-[280px]">
