@@ -14,7 +14,7 @@ Requirements for initial release. Each maps to roadmap phases.
 - [x] **HERO-03**: Visitor sees a real app screenshot or device mockup in the hero section
 - [ ] **NAV-01**: Visitor can navigate to any section via sticky navigation header with logo, anchor links, and CTA button
 - [ ] **NAV-02**: Navigation collapses to a mobile-friendly hamburger menu on small screens
-- [ ] **FOOT-01**: Footer displays contact info, privacy note, and link to the live web app (term-pulse.web.app)
+- [x] **FOOT-01**: Footer displays contact info, privacy note, and link to the live web app (term-pulse.web.app)
 
 ### Content Sections
 
@@ -113,7 +113,7 @@ Which phases cover which requirements. Updated during roadmap creation.
 | FEAT-02 | Phase 2 | Complete |
 | HOW-01 | Phase 2 | Complete |
 | HOW-02 | Phase 2 | Complete |
-| FOOT-01 | Phase 2 | Pending |
+| FOOT-01 | Phase 2 | Complete |
 | PROOF-01 | Phase 2 | Complete |
 | CTA-01 | Phase 2 | Complete |
 | NAV-01 | Phase 3 | Pending |

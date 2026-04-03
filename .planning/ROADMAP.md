@@ -50,7 +50,7 @@ Plans:
 Plans:
 - [x] 02-01-PLAN.md — Icon map utility, phone mockup components, and HeroSection with split layout
 - [x] 02-02-PLAN.md — SocialProofBar, FeaturesSection with icon circles, and HowItWorksSection with step connectors
-- [ ] 02-03-PLAN.md — FooterSection with CTA, page.tsx rewrite replacing prototype with production sections
+- [x] 02-03-PLAN.md — FooterSection with CTA, page.tsx rewrite replacing prototype with production sections
 **UI hint**: yes
 
 ### Phase 3: Navigation & Interactive Sections
