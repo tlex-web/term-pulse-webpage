@@ -14,12 +14,11 @@ Convince visiting students that TermPulse solves a real problem they have — ba
 
 - [x] Warm, personal visual design using TermPulse's terracotta palette — Validated in Phase 1: Foundation & Design System
 - [x] Responsive design (mobile + desktop) — Validated in Phase 1: Foundation & Design System
+- [x] Hero section with compelling tagline and call-to-action — Validated in Phase 2: Static Content Sections
+- [x] Feature showcase highlighting planner, time tracking, and estimation insights — Validated in Phase 2: Static Content Sections
+- [x] "How it works" section explaining the estimation feedback loop step-by-step — Validated in Phase 2: Static Content Sections
 
 ### Active
-
-- [ ] Hero section with compelling tagline and call-to-action
-- [ ] Feature showcase highlighting planner, time tracking, and estimation insights
-- [ ] "How it works" section explaining the estimation feedback loop step-by-step
 - [ ] App screenshots section with real screenshots from the app
 - [ ] Interest/tester signup form collecting email, platform preference, and what interests them
 - [ ] Self-improvement messaging angle ("Get better at planning, week by week")
@@ -112,4 +111,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-04-03 after Phase 1 completion*
+*Last updated: 2026-04-04 after Phase 2 completion*
