@@ -53,16 +53,16 @@ Exceptions:
 
 ## Typography
 
-Inherited from Phase 1 -- no changes. Phase 2 uses these roles:
+Inherited from Phase 1 -- no changes. Phase 2 uses exactly 4 sizes: 14px, 16px, 36px, 56px. Weight (400 vs 700) is the primary differentiator within a size.
 
 | Role | Size (mobile / desktop) | Weight | Line Height | Letter Spacing | Phase 2 Usage |
 |------|-------------------------|--------|-------------|----------------|---------------|
 | Hero headline | 40px / 56px | 700 | 1.1 | -0.02em | Hero section h1 |
 | Section heading | 28px / 36px | 700 | 1.2 | -0.02em | Features h2, How it Works h2 |
-| Card title | 18px / 18px | 700 | 1.4 | normal | Feature card h3, step title h3 |
+| Stats value | 28px / 36px | 700 | 1.2 | -0.02em | Social proof numbers (reuses section heading size for visual impact) |
+| Card title | 16px / 16px | 700 | 1.4 | normal | Feature card h3, step title h3 (bold weight distinguishes from 16px/400 body) |
 | Body / Description | 16px / 16px | 400 | 1.6 | normal | Hero subheadline, feature descriptions, step descriptions, section subtitles |
 | Label / Small | 14px / 14px | 700 | 1.4 | 0.01em | Badge text, footer links, privacy note |
-| Stats value | 24px / 24px | 700 | 1.2 | normal | Social proof numbers |
 | Stats label | 14px / 14px | 400 | 1.4 | normal | Social proof descriptions |
 
 Section headings: centered (per Phase 1 D-14).
@@ -135,7 +135,7 @@ Accent reserved for (Phase 2): Social proof stat values, feature card icon foreg
 | Background | `bg-cream-dark` (secondary) | `bg-cream-dark` (secondary) |
 
 **Each stat item:**
-- Value: 24px, weight 700, `text-terracotta` -- centered
+- Value: 28px mobile / 36px desktop, weight 700, `text-terracotta` -- centered (reuses section heading size for visual impact)
 - Label: 14px, weight 400, `text-brown-muted` -- centered, margin-top 4px
 
 **Third item ("1" / "Built by a student, for students"):** Render the value "1" visually hidden or omitted. Display only the label as a standalone tagline in italic or slightly different styling. Recommendation: skip the value for this item, render only the label text at 14px `text-brown-muted`, maintaining visual consistency with the other labels. The value "1" adds no meaning.
@@ -159,7 +159,7 @@ Accent reserved for (Phase 2): Social proof stat values, feature card icon foreg
 **Each feature card (existing Card component, default padding):**
 1. Icon circle: 48x48px flex container, `bg-terracotta-light` (#F5DDD0), `rounded-full`, centered icon
 2. Icon: lucide-react component (resolved via icon map), 24x24px (`h-6 w-6`), `text-terracotta` (#C4653A)
-3. Title h3: `feature.title` -- 18px, weight 700, `text-brown`, margin-top 16px
+3. Title h3: `feature.title` -- 16px, weight 700, `text-brown`, margin-top 16px
 4. Description p: `feature.description` -- 14px, weight 400, `text-brown-muted`, margin-top 8px, line-height 1.6
 
 **Icon mapping (new `src/lib/icons.ts`):**
@@ -185,7 +185,7 @@ Accent reserved for (Phase 2): Social proof stat values, feature card icon foreg
 
 **Each step (uses Card component, compact padding):**
 1. Number circle: 40x40px, `bg-terracotta-dark` (#A34E28), white text, weight 700, `rounded-full`, flex centered
-2. Title h3: `step.title` -- 18px (or existing `font-bold`), weight 700, `text-brown`, margin-top 12px
+2. Title h3: `step.title` -- 16px, weight 700, `text-brown`, margin-top 12px
 3. Description p: `step.description` -- 14px, weight 400, `text-brown-muted`, margin-top 4px
 
 **Desktop connectors (between steps 1-2, 2-3, 3-4):**
