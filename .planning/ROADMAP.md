@@ -78,7 +78,9 @@ Plans:
   3. Developer receives form submissions via Web3Forms (or equivalent lightweight service)
   4. Visitor sees a clear success confirmation message after submitting
   5. Spam submissions are blocked by a honeypot field without affecting real users
-**Plans**: TBD
+**Plans:** 1 plan
+Plans:
+- [ ] 04-01-PLAN.md — Install form libraries (react-hook-form + Zod), build SignupSection with split layout, validation, Web3Forms integration, honeypot spam protection, and animated success state
 **UI hint**: yes
 
 ### Phase 5: Polish, Accessibility & Launch
@@ -104,5 +106,5 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 | 1. Foundation & Design System | 2/2 | Complete | - |
 | 2. Static Content Sections | 3/3 | Complete |  |
 | 3. Navigation & Interactive Sections | 1/2 | In Progress|  |
-| 4. Signup Form & Integration | 0/TBD | Not started | - |
+| 4. Signup Form & Integration | 0/1 | Not started | - |
 | 5. Polish, Accessibility & Launch | 0/TBD | Not started | - |
