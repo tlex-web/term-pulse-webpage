@@ -17,10 +17,10 @@ Convince visiting students that TermPulse solves a real problem they have — ba
 - [x] Hero section with compelling tagline and call-to-action — Validated in Phase 2: Static Content Sections
 - [x] Feature showcase highlighting planner, time tracking, and estimation insights — Validated in Phase 2: Static Content Sections
 - [x] "How it works" section explaining the estimation feedback loop step-by-step — Validated in Phase 2: Static Content Sections
+- [x] Interest/tester signup form collecting email, platform preference, and what interests them — Validated in Phase 4: Signup Form Integration
 
 ### Active
 - [ ] App screenshots section with real screenshots from the app
-- [ ] Interest/tester signup form collecting email, platform preference, and what interests them
 - [ ] Self-improvement messaging angle ("Get better at planning, week by week")
 - [ ] Deployed on Vercel
 
