@@ -139,7 +139,20 @@ export const FORM_CONFIG = {
     emailRequired: 'Email address is required.',
     submitButton: 'Sign up for early access',
     submitting: 'Signing up...',
+    successHeading: "You're in!",
+    submissionError: 'Something went wrong. Please try again.',
   },
+} as const;
+
+export const SIGNUP_CONTENT = {
+  heading: 'Get Early Access',
+  subheading: 'Be among the first to try TermPulse and shape how it evolves.',
+  benefits: [
+    'Get early access before public launch',
+    'Help shape the app with your feedback',
+    'Free forever \u2014 no hidden costs',
+  ],
+  privacyNote: 'Your data stays private. We only use your email to send early access updates.',
 } as const;
 
 export const FOOTER = {
