@@ -22,10 +22,10 @@ Requirements for initial release. Each maps to roadmap phases.
 - [x] **FEAT-02**: Each feature card has an icon or visual and a concise description using student-friendly language
 - [x] **HOW-01**: Visitor sees a step-by-step "How it works" section explaining the estimation feedback loop (estimate -> track -> learn -> improve)
 - [x] **HOW-02**: Each step has a visual element (icon, illustration, or mini screenshot) making the flow scannable
-- [ ] **SHOT-01**: Visitor sees real app screenshots displayed on device mockups (3-5 key screens)
-- [ ] **SHOT-02**: Screenshots showcase planner, time tracking, and estimation insights screens
-- [ ] **FAQ-01**: Visitor can expand/collapse 4-6 FAQ items answering common questions (Is it free? What platforms? When can I try it? Is my data private?)
-- [ ] **FAQ-02**: FAQ section is positioned after the feature/how-it-works content and before or near the signup form
+- [x] **SHOT-01**: Visitor sees real app screenshots displayed on device mockups (3-5 key screens)
+- [x] **SHOT-02**: Screenshots showcase planner, time tracking, and estimation insights screens
+- [x] **FAQ-01**: Visitor can expand/collapse 4-6 FAQ items answering common questions (Is it free? What platforms? When can I try it? Is my data private?)
+- [x] **FAQ-02**: FAQ section is positioned after the feature/how-it-works content and before or near the signup form
 
 ### Tester Signup
 
@@ -118,10 +118,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 | CTA-01 | Phase 2 | Complete |
 | NAV-01 | Phase 3 | Complete |
 | NAV-02 | Phase 3 | Complete |
-| SHOT-01 | Phase 3 | Pending |
-| SHOT-02 | Phase 3 | Pending |
-| FAQ-01 | Phase 3 | Pending |
-| FAQ-02 | Phase 3 | Pending |
+| SHOT-01 | Phase 3 | Complete |
+| SHOT-02 | Phase 3 | Complete |
+| FAQ-01 | Phase 3 | Complete |
+| FAQ-02 | Phase 3 | Complete |
 | FORM-01 | Phase 4 | Pending |
 | FORM-02 | Phase 4 | Pending |
 | FORM-03 | Phase 4 | Pending |

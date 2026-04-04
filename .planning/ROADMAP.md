@@ -65,7 +65,7 @@ Plans:
 **Plans:** 1/2 plans executed
 Plans:
 - [x] 03-01-PLAN.md — Shared foundation updates (constants, icons, component variants, CSS) and sticky Navbar with MobileMenu
-- [ ] 03-02-PLAN.md — ScreenshotSection carousel, FAQSection accordion, and page.tsx wiring with visual checkpoint
+- [x] 03-02-PLAN.md — ScreenshotSection carousel, FAQSection accordion, and page.tsx wiring with visual checkpoint
 **UI hint**: yes
 
 ### Phase 4: Signup Form & Integration
