@@ -9,8 +9,28 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'TermPulse - Learn to Estimate Time Accurately',
-  description: 'A weekly planner that teaches university students to estimate time accurately. Track, learn, and improve your planning skills.',
+  metadataBase: new URL("https://term-pulse.web.app"),
+  title: "TermPulse \u2014 Learn to Estimate Time Accurately",
+  description:
+    "A weekly planner that teaches university students to estimate time accurately. Track how long tasks actually take, see where your estimates were off, and improve week by week.",
+  openGraph: {
+    title: "TermPulse \u2014 Learn to Estimate Time Accurately",
+    description:
+      "Track how long tasks actually take. See where your estimates were off. Improve week by week.",
+    siteName: "TermPulse",
+    type: "website",
+    locale: "en_US",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "TermPulse \u2014 Learn to Estimate Time Accurately",
+    description:
+      "A weekly planner that teaches students to estimate time accurately.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({
