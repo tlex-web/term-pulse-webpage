@@ -12,8 +12,8 @@ Requirements for initial release. Each maps to roadmap phases.
 - [x] **HERO-01**: Visitor sees a compelling headline and subheadline communicating the self-improvement angle within 5 seconds of landing
 - [x] **HERO-02**: Visitor sees a primary CTA button ("Sign up for early access" or similar) prominently in the hero section
 - [x] **HERO-03**: Visitor sees a real app screenshot or device mockup in the hero section
-- [ ] **NAV-01**: Visitor can navigate to any section via sticky navigation header with logo, anchor links, and CTA button
-- [ ] **NAV-02**: Navigation collapses to a mobile-friendly hamburger menu on small screens
+- [x] **NAV-01**: Visitor can navigate to any section via sticky navigation header with logo, anchor links, and CTA button
+- [x] **NAV-02**: Navigation collapses to a mobile-friendly hamburger menu on small screens
 - [x] **FOOT-01**: Footer displays contact info, privacy note, and link to the live web app (term-pulse.web.app)
 
 ### Content Sections
@@ -116,8 +116,8 @@ Which phases cover which requirements. Updated during roadmap creation.
 | FOOT-01 | Phase 2 | Complete |
 | PROOF-01 | Phase 2 | Complete |
 | CTA-01 | Phase 2 | Complete |
-| NAV-01 | Phase 3 | Pending |
-| NAV-02 | Phase 3 | Pending |
+| NAV-01 | Phase 3 | Complete |
+| NAV-02 | Phase 3 | Complete |
 | SHOT-01 | Phase 3 | Pending |
 | SHOT-02 | Phase 3 | Pending |
 | FAQ-01 | Phase 3 | Pending |
