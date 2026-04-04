@@ -5,6 +5,7 @@ import { FeaturesSection } from '@/components/FeaturesSection';
 import { HowItWorksSection } from '@/components/HowItWorksSection';
 import { ScreenshotSection } from '@/components/ScreenshotSection';
 import { FAQSection } from '@/components/FAQSection';
+import { SignupSection } from '@/components/SignupSection';
 import { FooterSection } from '@/components/FooterSection';
 
 export default function Home() {
@@ -18,6 +19,7 @@ export default function Home() {
         <HowItWorksSection />
         <ScreenshotSection />
         <FAQSection />
+        <SignupSection />
         <FooterSection />
       </main>
     </>
