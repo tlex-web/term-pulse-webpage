@@ -52,18 +52,18 @@ Exceptions:
 
 ## Typography
 
-Inherited from Phase 1 -- no changes. Phase 3 uses exactly 4 sizes: 14px, 16px, 28px/36px, and introduces no new sizes.
+Inherited from Phase 1 -- no changes. Phase 3 uses exactly 4 sizes from the established scale: 14px, 16px, 28px/36px. No new sizes introduced.
 
 | Role | Size (mobile / desktop) | Weight | Line Height | Phase 3 Usage |
 |------|-------------------------|--------|-------------|---------------|
 | Section heading | 28px / 36px | 700 | 1.2 | Screenshots section h2, FAQ section h2 |
 | Nav link | 16px / 16px | 400 | 1.5 | Desktop nav text links |
 | Nav link (active) | 16px / 16px | 700 | 1.5 | Active section nav link (bold shift indicates current section) |
-| Nav wordmark | 20px / 20px | 700 | 1.2 | "TermPulse" text logo in navbar |
+| Nav wordmark | 16px / 16px | 700 | 1.2 | "TermPulse" text logo in navbar -- differentiated from nav links by weight 700 and `text-brown` color |
 | FAQ question | 16px / 16px | 700 | 1.5 | Accordion trigger text |
 | FAQ answer | 16px / 16px | 400 | 1.6 | Accordion content body |
 | Label / Small | 14px / 14px | 400 | 1.4 | Screenshot caption labels, carousel dot sr-only labels |
-| Mobile menu link | 20px / n/a | 700 | 1.5 | Full-screen overlay nav links |
+| Mobile menu link | 16px / n/a | 700 | 1.5 | Full-screen overlay nav links -- differentiated by weight 700, generous spacing (32px gap), and centered layout |
 
 ---
 
@@ -106,9 +106,9 @@ Accent reserved for (Phase 3): Active nav link indicator (underline or text colo
 **Scroll detection:** Intersection Observer on the hero section, OR `scroll` event with threshold at 50px. When scrolled past threshold, toggle `isScrolled` state which applies solid background + shadow.
 
 **Desktop nav content (left to right):**
-1. Wordmark: "TermPulse" -- 20px, weight 700, `text-brown`, no icon/logo image (per D-02)
+1. Wordmark: "TermPulse" -- 16px, weight 700, `text-brown`, no icon/logo image (per D-02). Distinguished from nav links by bold weight and primary text color.
 2. Nav links: `NAV_ITEMS` mapped to anchor `<a>` tags. 16px, weight 400, `text-brown-muted`. Gap: 32px between links. Active link: `text-terracotta` + `font-bold` + 2px bottom border `border-terracotta` (per D-03).
-3. "Sign Up" rendered as `Button variant="primary" size="sm" href="#signup"` (per D-04). Separated from text links.
+3. "Get Early Access" rendered as `Button variant="primary" size="sm" href="#signup"` (per D-04). Separated from text links.
 
 **Active section detection (per D-03):** Intersection Observer watching each section element. As each section enters the viewport (threshold ~0.3 or top edge within navbar height + offset), the corresponding nav link receives active styling. Only one link active at a time.
 
@@ -133,8 +133,8 @@ Accent reserved for (Phase 3): Active nav link indicator (underline or text colo
 | Body scroll | Locked via `overflow: hidden` on `<body>` when open (per D-10) |
 
 **Content stack (centered, flex-col, gap 32px):**
-1. Nav links: `NAV_ITEMS` (excluding "Sign Up") as anchor links. 20px, weight 700, `text-brown`. Tap scrolls to section AND closes menu (per D-09).
-2. CTA button: `Button variant="primary" size="lg" href="#signup"` -- "Sign up for early access". Positioned at bottom of link list with margin-top 16px.
+1. Nav links: `NAV_ITEMS` (excluding CTA) as anchor links. 16px, weight 700, `text-brown`. Differentiated from desktop nav by bold weight, generous 32px vertical gap, and centered full-screen layout. Tap scrolls to section AND closes menu (per D-09).
+2. CTA button: `Button variant="primary" size="lg" href="#signup"` -- "Get early access". Positioned at bottom of link list with margin-top 16px.
 
 **Close triggers:** Tapping a nav link, tapping hamburger X, pressing Escape key, tapping overlay background outside link area.
 
@@ -244,7 +244,7 @@ All copy is sourced from `src/lib/constants.ts`. No hardcoded text in components
 | Element | Copy | Source |
 |---------|------|--------|
 | Navbar wordmark | "TermPulse" | Hardcoded in component (brand name, not variable content) |
-| Nav CTA | "Sign Up" | `NAV_ITEMS[4].label` |
+| Nav CTA | "Get Early Access" | `NAV_ITEMS[4].label` |
 | Nav links | "Features", "How it Works", "Screenshots", "FAQ" | `NAV_ITEMS[0-3].label` |
 | Screenshots heading | "See TermPulse in action" | New constant: `SCREENSHOTS_HEADING.title` |
 | Screenshots subtitle | "Real screens from the app -- planner, tracking, and insights at a glance." | New constant: `SCREENSHOTS_HEADING.subtitle` |
@@ -255,7 +255,7 @@ All copy is sourced from `src/lib/constants.ts`. No hardcoded text in components
 | FAQ Q3 | "When can I try it?" / "The web app is live now..." | `FAQ_ITEMS[2]` |
 | FAQ Q4 | "Is my data private?" / "Your data stays on your device..." | `FAQ_ITEMS[3]` |
 | FAQ Q5 | "Do I need to be a university student?" / "TermPulse is designed for students..." | `FAQ_ITEMS[4]` |
-| Mobile menu CTA | "Sign up for early access" | `HERO_CONTENT.primaryCta` |
+| Mobile menu CTA | "Get early access" | `HERO_CONTENT.primaryCta` |
 | Empty state | Not applicable -- Phase 3 displays predefined content, no data-dependent views | -- |
 | Error state | Not applicable -- Phase 3 has no data fetching or form submission | -- |
 | Destructive confirmation | Not applicable -- Phase 3 has no destructive actions | -- |
@@ -308,7 +308,7 @@ export const FAQ_HEADING = {
 
 | File | Change |
 |------|--------|
-| `src/lib/constants.ts` | Add `SCREENSHOTS_HEADING`, `SCREENSHOT_ITEMS`, `FAQ_HEADING` constants |
+| `src/lib/constants.ts` | Add `SCREENSHOTS_HEADING`, `SCREENSHOT_ITEMS`, `FAQ_HEADING` constants. Update `NAV_ITEMS[4].label` from "Sign Up" to "Get Early Access". |
 | `src/app/page.tsx` | Add Navbar, ScreenshotSection, FAQSection to page composition. Add `id` attributes to existing sections for anchor navigation. |
 | `src/components/PhoneMockup.tsx` | Add optional `size` prop (`"default"` or `"gallery"`) for gallery-specific sizing |
 | `src/components/WireframePlaceholder.tsx` | Add optional `label` prop to display screen name (e.g., "Weekly Planner") centered on wireframe |
