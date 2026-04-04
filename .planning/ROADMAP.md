@@ -80,7 +80,7 @@ Plans:
   5. Spam submissions are blocked by a honeypot field without affecting real users
 **Plans:** 1 plan
 Plans:
-- [ ] 04-01-PLAN.md — Install form libraries (react-hook-form + Zod), build SignupSection with split layout, validation, Web3Forms integration, honeypot spam protection, and animated success state
+- [x] 04-01-PLAN.md — Install form libraries (react-hook-form + Zod), build SignupSection with split layout, validation, Web3Forms integration, honeypot spam protection, and animated success state
 **UI hint**: yes
 
 ### Phase 5: Polish, Accessibility & Launch
