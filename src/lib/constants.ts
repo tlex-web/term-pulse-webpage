@@ -105,11 +105,11 @@ export const SCREENSHOTS_HEADING = {
 } as const;
 
 export const SCREENSHOT_ITEMS = [
-  { label: 'Weekly Planner' },
-  { label: 'Time Tracking' },
-  { label: 'Estimation Insights' },
-  { label: 'Task Detail' },
-  { label: 'Settings' },
+  { label: 'Weekly Planner', alt: 'TermPulse weekly planner view showing tasks scheduled across weekdays with time estimates' },
+  { label: 'Time Tracking', alt: 'TermPulse time tracking screen with active timer and logged hours for the current task' },
+  { label: 'Estimation Insights', alt: 'TermPulse estimation insights dashboard showing accuracy trends and bias indicators' },
+  { label: 'Task Detail', alt: 'TermPulse task detail view with estimated and actual time, category, and notes' },
+  { label: 'Settings', alt: 'TermPulse settings screen with profile preferences and notification options' },
 ] as const;
 
 export const FAQ_HEADING = {

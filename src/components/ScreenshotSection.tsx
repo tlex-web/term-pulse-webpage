@@ -105,7 +105,7 @@ export function ScreenshotSection() {
               className="flex flex-col items-center gap-3 snap-center shrink-0 w-[calc(100vw-64px)] md:w-[280px] lg:w-[300px]"
             >
               <div className="w-full flex justify-center">
-                <PhoneMockup size="gallery" label={`TermPulse ${item.label} screen`}>
+                <PhoneMockup size="gallery" label={item.alt}>
                   <WireframePlaceholder label={item.label} />
                 </PhoneMockup>
               </div>
