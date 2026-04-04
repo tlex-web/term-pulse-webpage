@@ -93,7 +93,12 @@ Plans:
   3. Page uses static generation (SSG) and achieves Lighthouse performance score 90+ on mobile
   4. Page is deployed on Vercel with automatic deploys from the repository
   5. Page has proper meta tags (title, description, Open Graph) for social sharing on Discord, WhatsApp, etc.
-**Plans**: TBD
+**Plans:** 4 plans
+Plans:
+- [ ] 05-01-PLAN.md — WCAG AA contrast fixes, focus ring remediation, descriptive screenshot alt text
+- [ ] 05-02-PLAN.md — AnimateOnScroll wrapper, scroll-reveal animations, staggered children for sections
+- [ ] 05-03-PLAN.md — SEO metadata (Open Graph, Twitter cards), OG image generation, JSON-LD structured data, SSG verification
+- [ ] 05-04-PLAN.md — Vercel deployment, environment variable config, Lighthouse and final verification checkpoint
 **UI hint**: yes
 
 ## Progress
@@ -107,4 +112,4 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 | 2. Static Content Sections | 3/3 | Complete |  |
 | 3. Navigation & Interactive Sections | 1/2 | In Progress|  |
 | 4. Signup Form & Integration | 0/1 | Not started | - |
-| 5. Polish, Accessibility & Launch | 0/TBD | Not started | - |
+| 5. Polish, Accessibility & Launch | 0/4 | Not started | - |
