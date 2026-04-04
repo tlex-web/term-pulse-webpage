@@ -365,14 +365,14 @@ async function onSubmit(data: SignupFormData) {
 | A1 | Motion AnimatePresence `mode="wait"` with opacity transitions works for form/success crossfade | Architecture Patterns (Pattern 5) | LOW -- well-known pattern, fallback is CSS transitions |
 | A2 | Web3Forms JSON response has `{ success: boolean, message?: string }` shape | Code Examples | MEDIUM -- if different shape, error handling logic needs adjustment. Verify at integration time. |
 
-## Open Questions
+## Open Questions (RESOLVED)
 
-1. **Web3Forms Access Key**
+1. **Web3Forms Access Key** — RESOLVED: Plan Task 1 creates `.env.example` documenting the `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` variable and `.env.local` with a placeholder. The `user_setup` frontmatter block provides the URL and variable name for the developer to configure before execution.
    - What we know: Developer must create a free account at web3forms.com and generate an access key
    - What's unclear: Has the developer already created the key? Is it stored anywhere?
    - Recommendation: Plan should include a task to create `.env.local` with the key and `.env.example` documenting the variable name. Execution will need the actual key value.
 
-2. **Zod v4 + @hookform/resolvers Runtime Behavior**
+2. **Zod v4 + @hookform/resolvers Runtime Behavior** — RESOLVED: Use `import { z } from "zod"` (not `"zod/v4"`) per Pitfall 1. Task 1 acceptance criteria explicitly verifies this import path. Fallback is react-hook-form built-in `validate` option if runtime issues arise.
    - What we know: @hookform/resolvers v5.2.2 claims Zod v4 support, but GitHub issues report edge cases
    - What's unclear: Whether the specific schema pattern (string + email + optional) triggers any known bugs
    - Recommendation: Test the form locally immediately after wiring up the resolver. If issues arise, fallback is manual validation via react-hook-form's built-in `validate` option (no Zod).
