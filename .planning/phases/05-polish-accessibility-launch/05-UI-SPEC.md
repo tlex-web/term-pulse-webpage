@@ -52,7 +52,7 @@ Exceptions: Animation translateY offset uses 24px (6 units on the 4px grid), not
 | Role | Size | Weight | Line Height |
 |------|------|--------|-------------|
 | Body | 16px | 400 (regular) | 1.5 |
-| Label / Small | 14px | 500 (medium) | 1.4 |
+| Label / Small | 14px | 400 (regular) | 1.4 |
 | Heading (section) | 28px | 700 (bold) | 1.2 |
 | Display (hero) | 40px (mobile) / 56px (desktop) | 700 (bold) | 1.1 |
 
