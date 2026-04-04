@@ -4,6 +4,7 @@ interface PhoneMockupProps {
   children: React.ReactNode;
   size?: 'default' | 'gallery';
   label?: string;
+  priority?: boolean;
   className?: string;
 }
 
@@ -12,11 +13,12 @@ const sizeClasses: Record<'default' | 'gallery', string> = {
   gallery: 'w-[200px] md:w-[240px] lg:w-[260px] aspect-[9/19.5]',
 };
 
-export function PhoneMockup({ children, size = 'default', label = 'TermPulse app preview', className }: PhoneMockupProps) {
+export function PhoneMockup({ children, size = 'default', label = 'TermPulse app preview', priority = false, className }: PhoneMockupProps) {
   return (
     <div
       role="img"
       aria-label={label}
+      data-priority={priority}
       className={cn(
         'relative rounded-[40px] border-[8px] border-brown/80 bg-white p-2 shadow-xl',
         sizeClasses[size],

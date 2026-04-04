@@ -33,7 +33,7 @@ export function HeroSection() {
 
         {/* Mockup column */}
         <div className="mt-12 lg:mt-0 lg:w-[45%] flex justify-center">
-          <PhoneMockup>
+          <PhoneMockup priority>
             <WireframePlaceholder />
           </PhoneMockup>
         </div>
