@@ -17,14 +17,14 @@ export function FooterSection() {
                 href={FOOTER.appUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-sm text-terracotta hover:underline"
+                className="text-sm text-terracotta-dark hover:underline"
               >
                 {FOOTER.appUrlLabel}
               </a>
               <span className="text-brown-muted/30">|</span>
               <a
                 href={`mailto:${FOOTER.contactEmail}`}
-                className="text-sm text-terracotta hover:underline"
+                className="text-sm text-terracotta-dark hover:underline"
               >
                 {FOOTER.contactEmail}
               </a>

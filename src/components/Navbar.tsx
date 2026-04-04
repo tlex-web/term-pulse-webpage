@@ -85,7 +85,7 @@ export function Navbar() {
               className={cn(
                 'text-base transition-colors duration-200',
                 activeSection === item.href.slice(1)
-                  ? 'text-terracotta font-bold border-b-2 border-terracotta pb-1'
+                  ? 'text-terracotta-dark font-bold border-b-2 border-terracotta-dark pb-1'
                   : 'text-brown-muted hover:text-brown'
               )}
             >

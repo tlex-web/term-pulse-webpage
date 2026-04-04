@@ -84,7 +84,7 @@ export function ScreenshotSection() {
             'h-10 w-10 rounded-full bg-cream shadow-sm',
             'text-brown-muted hover:text-terracotta hover:shadow-md',
             'transition-all duration-200',
-            'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta/50 focus-visible:ring-offset-2',
+            'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta-dark focus-visible:ring-offset-2',
             activeIndex === 0 && 'opacity-30 cursor-not-allowed hover:text-brown-muted hover:shadow-sm'
           )}
         >
@@ -126,7 +126,7 @@ export function ScreenshotSection() {
             'h-10 w-10 rounded-full bg-cream shadow-sm',
             'text-brown-muted hover:text-terracotta hover:shadow-md',
             'transition-all duration-200',
-            'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta/50 focus-visible:ring-offset-2',
+            'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta-dark focus-visible:ring-offset-2',
             activeIndex === SCREENSHOT_ITEMS.length - 1 && 'opacity-30 cursor-not-allowed hover:text-brown-muted hover:shadow-sm'
           )}
         >
@@ -144,7 +144,7 @@ export function ScreenshotSection() {
             aria-current={activeIndex === index ? 'true' : undefined}
             className={cn(
               'rounded-full transition-all duration-200',
-              'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta/50',
+              'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta-dark',
               activeIndex === index
                 ? 'h-3 w-3 bg-terracotta'
                 : 'h-2 w-2 bg-brown-muted/30 hover:bg-brown-muted/50'

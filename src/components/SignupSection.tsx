@@ -196,8 +196,8 @@ export function SignupSection() {
                             "min-h-[44px] px-5 rounded-full text-sm font-bold border-2 transition-colors duration-200",
                             selectedPlatform === option.value
                               ? "bg-terracotta-dark text-white border-terracotta-dark"
-                              : "border-terracotta text-terracotta bg-transparent hover:bg-cream",
-                            "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta/50 focus-visible:ring-offset-2"
+                              : "border-terracotta-dark text-terracotta-dark bg-transparent hover:bg-cream",
+                            "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta-dark focus-visible:ring-offset-2"
                           )}
                         >
                           {option.label}

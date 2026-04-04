@@ -72,7 +72,7 @@ export function MobileMenu({ isOpen, onClose, onNavClick, activeSection }: Mobil
             onClick={(e) => handleLinkClick(e, item.href)}
             className={cn(
               'text-base font-bold transition-colors duration-200',
-              activeSection === item.href.slice(1) ? 'text-terracotta' : 'text-brown'
+              activeSection === item.href.slice(1) ? 'text-terracotta-dark' : 'text-brown'
             )}
           >
             {item.label}

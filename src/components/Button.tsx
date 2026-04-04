@@ -18,9 +18,9 @@ const variantStyles: Record<ButtonVariant, string> = {
   primary:
     'bg-terracotta-dark text-white hover:bg-terracotta-darker rounded-lg shadow-sm font-bold',
   secondary:
-    'border-2 border-terracotta text-terracotta hover:bg-cream rounded-lg font-bold',
-  ghost: 'text-terracotta hover:text-terracotta-dark font-bold',
-  icon: 'min-w-[48px] min-h-[48px] flex items-center justify-center text-brown-muted hover:text-terracotta',
+    'border-2 border-terracotta-dark text-terracotta-dark hover:bg-cream rounded-lg font-bold',
+  ghost: 'text-terracotta-dark hover:text-terracotta-darker font-bold',
+  icon: 'min-w-[48px] min-h-[48px] flex items-center justify-center text-brown-muted hover:text-terracotta-dark',
 };
 
 const sizeStyles: Record<ButtonSize, string> = {
@@ -30,7 +30,7 @@ const sizeStyles: Record<ButtonSize, string> = {
 };
 
 const focusStyles =
-  'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta/50 focus-visible:ring-offset-2';
+  'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta-dark focus-visible:ring-offset-2';
 
 const transitionStyles = 'transition-colors duration-200 ease-in-out';
 

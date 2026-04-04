@@ -16,7 +16,7 @@ export function FAQItem({ item, isOpen, onToggle }: FAQItemProps) {
         aria-expanded={isOpen}
         className={cn(
           'flex w-full items-center justify-between py-4 text-left',
-          'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta/50 focus-visible:ring-offset-2'
+          'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta-dark focus-visible:ring-offset-2'
         )}
       >
         <span className="text-base font-bold text-brown pr-4">{item.question}</span>
