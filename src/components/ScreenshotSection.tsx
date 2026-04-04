@@ -15,6 +15,22 @@ export function ScreenshotSection() {
   const handleScroll = useCallback(() => {
     const container = scrollRef.current;
     if (!container || !container.children.length) return;
+
+    const scrollLeft = container.scrollLeft;
+    const maxScroll = container.scrollWidth - container.clientWidth;
+    const edgeThreshold = 10;
+
+    // At the edges, the first/last item can't reach the container center,
+    // so force the index to the boundary to keep arrows working correctly.
+    if (scrollLeft <= edgeThreshold) {
+      setActiveIndex(0);
+      return;
+    }
+    if (scrollLeft >= maxScroll - edgeThreshold) {
+      setActiveIndex(SCREENSHOT_ITEMS.length - 1);
+      return;
+    }
+
     const children = Array.from(container.children) as HTMLElement[];
     const containerRect = container.getBoundingClientRect();
     const containerCenter = containerRect.left + containerRect.width / 2;
