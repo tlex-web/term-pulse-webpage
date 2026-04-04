@@ -29,3 +29,15 @@ body {
   background-color: var(--color-cream);
   color: var(--color-brown);
 }
+
+section[id] {
+  scroll-margin-top: 80px;
+}
+
+.scrollbar-none {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}

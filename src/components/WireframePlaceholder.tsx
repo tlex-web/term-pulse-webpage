@@ -1,6 +1,10 @@
-export function WireframePlaceholder() {
+interface WireframePlaceholderProps {
+  label?: string;
+}
+
+export function WireframePlaceholder({ label }: WireframePlaceholderProps) {
   return (
-    <div aria-hidden="true" className="flex h-full flex-col gap-3 p-4">
+    <div aria-hidden="true" className={`flex h-full flex-col gap-3 p-4${label ? ' relative' : ''}`}>
       {/* Status bar */}
       <div className="flex items-center justify-between">
         <div className="h-2 w-10 rounded-full bg-brown/10" />
@@ -29,6 +33,13 @@ export function WireframePlaceholder() {
           <div key={i} className="h-3 w-8 rounded-full bg-brown/10" />
         ))}
       </div>
+
+      {/* Label overlay */}
+      {label && (
+        <div className="absolute inset-0 flex items-center justify-center">
+          <span className="text-sm font-medium text-brown/40">{label}</span>
+        </div>
+      )}
     </div>
   );
 }

@@ -11,7 +11,7 @@ export const NAV_ITEMS: NavItem[] = [
   { label: 'How it Works', href: '#how-it-works' },
   { label: 'Screenshots', href: '#screenshots' },
   { label: 'FAQ', href: '#faq' },
-  { label: 'Sign Up', href: '#signup' },
+  { label: 'Get Early Access', href: '#signup' },
 ];
 
 export const HERO_CONTENT = {
@@ -98,6 +98,23 @@ export const FAQ_ITEMS: FAQItem[] = [
     answer: 'TermPulse is designed for students, but anyone who wants to get better at estimating time can use it.',
   },
 ];
+
+export const SCREENSHOTS_HEADING = {
+  title: 'See TermPulse in action',
+  subtitle: 'Real screens from the app -- planner, tracking, and insights at a glance.',
+} as const;
+
+export const SCREENSHOT_ITEMS = [
+  { label: 'Weekly Planner' },
+  { label: 'Time Tracking' },
+  { label: 'Estimation Insights' },
+  { label: 'Task Detail' },
+  { label: 'Settings' },
+] as const;
+
+export const FAQ_HEADING = {
+  title: 'Frequently asked questions',
+} as const;
 
 export const SOCIAL_PROOF: SocialProofItem[] = [
   { value: '11', label: 'releases shipped' },

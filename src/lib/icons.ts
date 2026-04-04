@@ -6,6 +6,11 @@ import {
   TrendingUp,
   Target,
   ChevronRight,
+  ChevronLeft,
+  Menu,
+  X,
+  Plus,
+  Minus,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -17,4 +22,9 @@ export const iconMap: Record<string, LucideIcon> = {
   TrendingUp,
   Target,
   ChevronRight,
+  ChevronLeft,
+  Menu,
+  X,
+  Plus,
+  Minus,
 };
